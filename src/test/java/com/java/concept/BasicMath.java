@@ -10,6 +10,9 @@ public class BasicMath {
 		return c-d;
 	}
 
+	public int multiplication(int e,int f) {
+		return e*f;
+	}
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
@@ -19,6 +22,9 @@ public class BasicMath {
 		
 		int sub_result=bm.substraction(20, 12);
 		System.out.println("substraction of two number is :"+sub_result);
+		
+		int mult_result=bm.multiplication(4, 6);
+		System.out.println("multiplication of two number is "+mult_result);
 	}
 
 }
